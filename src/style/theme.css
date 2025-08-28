@@ -1,0 +1,34 @@
+.themed-app.light {
+  background: #fff;
+  color: #111;
+}
+
+your-app-root .themed-app.dark,
+.themed-app.dark {
+  background: #181818;
+  color: #fff;
+}
+
+.themed-app {
+  padding: 32px;
+  border-radius: 12px;
+  max-width: 600px;
+  margin: 32px auto;
+  box-shadow: 0 2px 12px #0001;
+  transition: background 0.3s, color 0.3s;
+}
+
+.themed-app button {
+  background: #222;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 16px;
+}
+
+.themed-app.light button {
+  background: #eee;
+  color: #222;
+}
